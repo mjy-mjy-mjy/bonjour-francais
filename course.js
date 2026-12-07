@@ -316,6 +316,30 @@ window.COURSE_LIBRARY = {
         "代词在否定句与多动词结构中的位置",
         "e caduc（弱读 e）"
       ]
+    },
+    {
+      "number": 24,
+      "title": "Le candidat idéal…",
+      "translation": "理想的应聘者",
+      "pages": "72–73",
+      "core": [
+        "读懂面试建议",
+        "职业场合自我介绍",
+        "复习 vous 命令式及必要性表达"
+      ]
+    },
+    {
+      "number": 25,
+      "title": "Enquête",
+      "translation": "街头调查",
+      "pages": "78–79",
+      "core": [
+        "询问休闲偏好",
+        "beaucoup、peu 与 un peu",
+        "代词 en 与 ça",
+        "否定 ne… plus",
+        "两个辅音之间的弱读 e"
+      ]
     }
   ],
   "lessons": [
@@ -12308,6 +12332,233 @@ window.COURSE_LIBRARY = {
         ]
       },
       "listening": "用教材对应第23课录音。先听大家在商量什么，再记提议的礼物、接受或拒绝的理由，最后回找 le／la／les 和 lui／leur 各指谁。也可请同伴朗读本站原创对话，先遮住文字听礼物、购买时间和谁负责通知。"
+    },
+    {
+      "number": 24,
+      "title": "Le candidat idéal…",
+      "translation": "理想的应聘者",
+      "pages": "72–73",
+      "core": [
+        "读懂面试建议",
+        "职业场合自我介绍",
+        "复习 vous 命令式及必要性表达"
+      ],
+      "sections": [
+        {
+          "id": "scope",
+          "title": "1. 读指南时先找什么",
+          "html": "<h2>01 / 读指南时先找什么</h2><p>第六单元的这篇讲义练习读懂建议，并把建议用在面试中。先圈出时间词，再找要求做或避免的动作。命令式与 il faut 是读懂新场景所用的旧知识。 本课范围见<a href=\"https://legacy.hueber.de/media/36/978-3-19-023384-7_GP_LNT1.PDF#page=78\">出版方教师指南</a>；本站对话、例句和练习均为原创。</p>"
+        },
+        {
+          "id": "words",
+          "title": "2. 从招聘启事到面试",
+          "html": "<h2>02 / 从招聘启事到面试</h2><p><i>une annonce</i> 是招聘启事，<i>un poste</i> 是职位，<i>un entretien d’embauche</i> 是求职面试。<i>Je viens pour le poste de libraire.</i> 我来应聘书店店员。<i>une entreprise</i> 指企业，<i>une équipe</i> 指团队。</p>"
+        },
+        {
+          "id": "advice",
+          "title": "3. 从动词判断该做什么",
+          "html": "<h2>03 / 从动词判断该做什么</h2><p><i>Vous apportez votre CV.</i> 表示「您带着简历」。给建议时去掉主语，动词仍用 vous 形式：<i>Apportez votre CV.</i> 请带上简历。<i>N’interrompez pas la personne.</i> 请别打断对方。找齐 n’ 和 pas 再判断建议的方向。<i>Il faut écouter.</i> 表示有必要听；faut 后用不定式。</p>"
+        },
+        {
+          "id": "reading",
+          "title": "4. 原创指南：到书店应聘",
+          "html": "<h2>04 / 原创指南：到书店应聘</h2><p><b>Avant l’entretien.</b> Relisez l’annonce. Notez les horaires de la librairie. <b>Pendant l’entretien.</b> Expliquez pourquoi vous aimez les livres. Ne regardez pas votre montre. À la fin, demandez quand vous pouvez commencer.</p><p>文中要求事先记下营业时间，面试时说明为什么喜欢书。最后的问题问入职时间。<i>quand</i> 是判断问题意图的线索。</p>"
+        },
+        {
+          "id": "speak",
+          "title": "5. 从建议变成现场回答",
+          "html": "<h2>05 / 从建议变成现场回答</h2><p><i>Bonjour, je m’appelle Nora. Je travaille dans un magasin. J’aime conseiller les clients. Quels sont les horaires du samedi ?</i> 先问候、说姓名与工作，再用具体问题了解岗位。对初次见面的面试官用 vous。</p>"
+        },
+        {
+          "id": "sound",
+          "title": "6. 听出面试词里的鼻元音",
+          "html": "<h2>06 / 听出面试词里的鼻元音</h2><p>慢读 <i>avant</i> /avɑ̃/、<i>question</i> /kɛstjɔ̃/、<i>matin</i> /matɛ̃/。三个词末尾的鼻元音不同；不要在末尾再加一个独立的 n。</p>"
+        },
+        {
+          "id": "writing",
+          "title": "7. 写给应聘者的便条",
+          "html": "<h2>07 / 写给应聘者的便条</h2><p>给第一次去书店面试的人写两条建议，一条讲准备，一条讲礼貌。参考：<i>Préparez un exemple. Ne coupez pas la parole.</i> 第一句请对方准备一个例子，第二句请对方别抢话。</p>"
+        },
+        {
+          "id": "practice",
+          "title": "8. 书面练习与答案",
+          "html": "<h2>08 / 书面练习与答案</h2><h3>A. 时间定位</h3><ol><li>指南中哪项准备在见面之前完成？</li></ol><details><summary>查看答案</summary><ol><li>记下书店营业时间，线索是 Avant l’entretien。</li></ol></details><h3>B. 识别提醒</h3><ol><li>指南禁止哪个动作？</li></ol><details><summary>查看答案</summary><ol><li>看手表。Ne regardez pas votre montre.</li></ol></details><h3>C. 辨认意图</h3><ol><li>结尾的问题要了解什么？</li></ol><details><summary>查看答案</summary><ol><li>什么时候可以开始工作。</li></ol></details><h3>D. 省略主语</h3><ol><li>把 Vous écoutez la question. 改成建议。</li></ol><details><summary>查看答案</summary><ol><li>Écoutez la question.</li></ol></details><h3>E. 否定建议</h3><ol><li>请用 regarder 表达「请别看手机」。</li></ol><details><summary>查看答案</summary><ol><li>Ne regardez pas votre téléphone.</li></ol></details><h3>F. 表达必要</h3><ol><li>用 il faut 改写 Préparez votre CV.</li></ol><details><summary>查看答案</summary><ol><li>Il faut préparer votre CV.</li></ol></details><h3>G. 选词</h3><ol><li>「我来应聘这个职位」中的职位用哪个词？</li></ol><details><summary>查看答案</summary><ol><li>le poste</li></ol></details><h3>H. 选择语体</h3><ol><li>与首次见面的面试官交谈，用 tu 还是 vous？</li></ol><details><summary>查看答案</summary><ol><li>vous。</li></ol></details><h3>I. 介绍自己</h3><ol><li>用一句话说明你在哪里工作。</li></ol><details><summary>查看答案</summary><ol><li>示例：Je travaille dans une librairie.</li></ol></details><h3>J. 追问</h3><ol><li>用法语询问周六的工作时间。</li></ol><details><summary>查看答案</summary><ol><li>示例：Quels sont les horaires du samedi ?</li></ol></details>"
+        }
+      ],
+      "quickQuestions": [
+        {
+          "id": "l24-q01",
+          "question": "哪句提醒应聘者避免某个动作？",
+          "options": [
+            "Ne parlez pas trop vite.",
+            "Parlez lentement."
+          ],
+          "answer": 0,
+          "explanation": "ne…pas 表示不要做某事。",
+          "group": "grammar"
+        },
+        {
+          "id": "l24-q02",
+          "question": "Relisez l’annonce. 是什么建议？",
+          "options": [
+            "把简历交给经理。",
+            "把招聘启事再读一遍。"
+          ],
+          "answer": 1,
+          "explanation": "relire 是重读，annonce 指启事。",
+          "group": "reading"
+        },
+        {
+          "id": "l24-q03",
+          "question": "Il faut ___ le nom du magasin.",
+          "options": [
+            "noter",
+            "notez"
+          ],
+          "answer": 0,
+          "explanation": "il faut 后用不定式。",
+          "group": "grammar"
+        }
+      ],
+      "categorySections": {
+        "grammar": [
+          "advice"
+        ],
+        "vocabulary": [
+          "words"
+        ],
+        "pronunciation": [
+          "sound"
+        ],
+        "reading": [
+          "reading"
+        ],
+        "speaking": [
+          "speak"
+        ],
+        "writing": [
+          "writing"
+        ]
+      },
+      "listening": "用教材面试录音，先听应聘者的语气，再把行为对应到指南中的建议。"
+    },
+    {
+      "number": 25,
+      "title": "Enquête",
+      "translation": "街头调查",
+      "pages": "78–79",
+      "core": [
+        "询问休闲偏好",
+        "beaucoup、peu 与 un peu",
+        "代词 en 与 ça",
+        "否定 ne… plus",
+        "两个辅音之间的弱读 e"
+      ],
+      "sections": [
+        {
+          "id": "scope",
+          "title": "1. 用街访了解休闲习惯",
+          "html": "<h2>01 / 用街访了解休闲习惯</h2><p>第七单元从街头调查开始。读问卷时分清三个问题：喜欢吗？做多少？现在还做吗？同一种活动可以有不同回答。 本课范围见<a href=\"https://legacy.hueber.de/media/36/978-3-19-023384-7_GP_LNT1.PDF#page=80\">出版方教师指南</a>；本站对话、例句和练习均为原创。</p>"
+        },
+        {
+          "id": "words",
+          "title": "2. 问卷里的活动",
+          "html": "<h2>02 / 问卷里的活动</h2><p><i>une enquête</i> 是调查，<i>un questionnaire</i> 是问卷。<i>faire de la danse</i> 跳舞，<i>lire des bandes dessinées</i> 看漫画。<i>deux fois par mois</i> 是每月两次，回答频率；<i>j’adore</i> 表示很喜欢，回答喜好。</p>"
+        },
+        {
+          "id": "quantity",
+          "title": "3. 数量少，还是有一点？",
+          "html": "<h2>03 / 数量少，还是有一点？</h2><p><i>Je lis beaucoup.</i> 我阅读量很大。加名词用 <i>beaucoup de livres</i>。<i>J’ai peu de temps.</i> 突出时间少；<i>J’ai un peu de temps.</i> 强调还有一点时间。元音前写 <i>peu d’argent</i>。<i>J’aime beaucoup lire.</i> 中 beaucoup 加强喜欢的程度。</p>"
+        },
+        {
+          "id": "pronouns",
+          "title": "4. 同一活动，用 en 还是 ça？",
+          "html": "<h2>04 / 同一活动，用 en 还是 ça？</h2><p><i>Vous faites de la danse ? — Oui, j’en fais un peu.</i> 说的是做这项活动的量。en 放在 fais 前，替代 de la danse；数量 un peu 留在动词后。<i>La danse, vous aimez ça ? — Oui, j’aime ça.</i> 此处 ça 指上文整项活动，跟在 aime 后。</p>"
+        },
+        {
+          "id": "change",
+          "title": "5. 从以前到现在：ne… plus",
+          "html": "<h2>05 / 从以前到现在：ne… plus</h2><p><i>Avant, je faisais du vélo. Maintenant, je n’en fais plus.</i> 以前骑车，现在不骑了。先认出 en 指 du vélo，再用 n’…plus 读出变化。对照 <i>Je n’en fais pas.</i> 只说明现在不做。<i>Je n’en fais plus.</i> 表示以前做过。</p>"
+        },
+        {
+          "id": "reading",
+          "title": "6. 原创街访：周末怎么过？",
+          "html": "<h2>06 / 原创街访：周末怎么过？</h2><p><i>— Bonjour ! Vous lisez des bandes dessinées ? — Oui, j’en lis beaucoup. — Et la danse, vous aimez ça ? — Oui, mais je n’en fais plus. Le samedi, je travaille.</i></p><p>受访者看很多漫画，也喜欢跳舞。周六要工作，现在不再跳舞。第二个 en 指跳舞，和第一个 en 指代的内容不同。</p>"
+        },
+        {
+          "id": "sound",
+          "title": "7. 听辨辅音之间的 e",
+          "html": "<h2>07 / 听辨辅音之间的 e</h2><p><i>Elle lit peu de livres.</i> 先慢读 de，再听自然语速下 /ə/ 是否变短或省去。<i>le samedi</i> 中也可以听到随语速而变化的弱读 e。书写时仍保留字母 e。</p>"
+        },
+        {
+          "id": "writing",
+          "title": "8. 把访谈记成两句",
+          "html": "<h2>08 / 把访谈记成两句</h2><p>先记录做多少，再记喜欢但已停止的活动。根据上面的街访可写：<i>Cette personne lit beaucoup de bandes dessinées. Elle aime la danse, mais elle n’en fait plus.</i> 换成第三人称时，fais 变为 fait。</p>"
+        },
+        {
+          "id": "practice",
+          "title": "9. 书面练习与答案",
+          "html": "<h2>09 / 书面练习与答案</h2><h3>A. 问卷</h3><ol><li>用问句询问对方是否看漫画。</li></ol><details><summary>查看答案</summary><ol><li>Vous lisez des bandes dessinées ?</li></ol></details><h3>B. 数量</h3><ol><li>补全 beaucoup ___ livres。</li></ol><details><summary>查看答案</summary><ol><li>de。数量表达后接名词。</li></ol></details><h3>C. 语气</h3><ol><li>想说「还有一点时间」，选 peu 还是 un peu？</li></ol><details><summary>查看答案</summary><ol><li>un peu：J’ai un peu de temps.</li></ol></details><h3>D. 省音</h3><ol><li>补全 peu ___ argent。</li></ol><details><summary>查看答案</summary><ol><li>d’：peu d’argent。</li></ol></details><h3>E. 回指</h3><ol><li>用 en 改写 Je lis beaucoup de magazines.</li></ol><details><summary>查看答案</summary><ol><li>J’en lis beaucoup.</li></ol></details><h3>F. 喜好</h3><ol><li>替换重复的话题：Le théâtre, j’aime le théâtre.</li></ol><details><summary>查看答案</summary><ol><li>Le théâtre, j’aime ça.</li></ol></details><h3>G. 变化</h3><ol><li>说「我不再跳舞了」，用 en 承接 de la danse。</li></ol><details><summary>查看答案</summary><ol><li>Je n’en fais plus.</li></ol></details><h3>H. 听读</h3><ol><li>受访者现在仍喜欢跳舞吗？</li></ol><details><summary>查看答案</summary><ol><li>喜欢；工作影响的是参加活动，不是喜好。</li></ol></details><h3>I. 频率</h3><ol><li>如何用法语说每月两次？</li></ol><details><summary>查看答案</summary><ol><li>deux fois par mois</li></ol></details><h3>J. 记录</h3><ol><li>把 J’en lis beaucoup. 改成 elle 作主语。</li></ol><details><summary>查看答案</summary><ol><li>Elle en lit beaucoup.</li></ol></details>"
+        }
+      ],
+      "quickQuestions": [
+        {
+          "id": "l25-q01",
+          "question": "Vous faites du vélo ? 如何回答「以前骑，现在不骑了」？",
+          "options": [
+            "Je n’en fais plus.",
+            "Je n’en fais pas beaucoup."
+          ],
+          "answer": 0,
+          "explanation": "n’…plus 表示习惯已经停止。",
+          "group": "grammar"
+        },
+        {
+          "id": "l25-q02",
+          "question": "La danse, j’adore ___.",
+          "options": [
+            "en",
+            "ça"
+          ],
+          "answer": 1,
+          "explanation": "ça 回指活动，作 adore 的宾语。",
+          "group": "grammar"
+        },
+        {
+          "id": "l25-q03",
+          "question": "J’ai ___ temps pour lire. 哪项表示还有一点时间？",
+          "options": [
+            "un peu de",
+            "peu de"
+          ],
+          "answer": 0,
+          "explanation": "un peu de 强调有一些。",
+          "group": "reading"
+        }
+      ],
+      "categorySections": {
+        "grammar": [
+          "quantity",
+          "pronouns",
+          "change"
+        ],
+        "vocabulary": [
+          "words"
+        ],
+        "pronunciation": [
+          "sound"
+        ],
+        "reading": [
+          "reading"
+        ],
+        "speaking": [
+          "reading"
+        ],
+        "writing": [
+          "writing"
+        ]
+      },
+      "listening": "用教材街访录音，第一遍记活动，第二遍分开记录喜好、活动量和已停止的活动。"
     }
   ]
 };

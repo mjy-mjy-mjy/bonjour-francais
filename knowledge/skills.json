@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "scope": "当前语义技能取自现有第1—23课，不代表A1全部知识；A2—B2为学习方向规划。",
+  "scope": "当前语义技能取自现有第1—25课，不代表A1全部知识；A2—B2为学习方向规划。",
   "branches": [
     {
       "id": "pronunciation",
@@ -414,6 +414,10 @@
         {
           "lesson": 16,
           "section": "words"
+        },
+        {
+          "lesson": 25,
+          "section": "words"
         }
       ],
       "requires": [
@@ -761,6 +765,10 @@
         {
           "lesson": 23,
           "section": "placement"
+        },
+        {
+          "lesson": 25,
+          "section": "change"
         }
       ],
       "requires": [
@@ -888,6 +896,10 @@
         {
           "lesson": 21,
           "section": "imperative"
+        },
+        {
+          "lesson": 24,
+          "section": "advice"
         }
       ],
       "requires": [
@@ -1425,6 +1437,10 @@
         {
           "lesson": 2,
           "section": "phrases"
+        },
+        {
+          "lesson": 24,
+          "section": "speak"
         }
       ],
       "requires": [
@@ -1545,6 +1561,10 @@
         {
           "lesson": 16,
           "section": "interview"
+        },
+        {
+          "lesson": 25,
+          "section": "reading"
         }
       ],
       "requires": [
@@ -1696,6 +1716,10 @@
         {
           "lesson": 23,
           "section": "reading"
+        },
+        {
+          "lesson": 24,
+          "section": "reading"
         }
       ],
       "requires": [
@@ -1819,6 +1843,10 @@
         },
         {
           "lesson": 23,
+          "section": "writing"
+        },
+        {
+          "lesson": 24,
           "section": "writing"
         }
       ],
@@ -2313,6 +2341,10 @@
         {
           "lesson": 22,
           "section": "obligation"
+        },
+        {
+          "lesson": 24,
+          "section": "advice"
         }
       ],
       "requires": [
@@ -2437,6 +2469,10 @@
         {
           "lesson": 23,
           "section": "sound"
+        },
+        {
+          "lesson": 25,
+          "section": "sound"
         }
       ],
       "requires": [
@@ -2469,6 +2505,58 @@
         "s-permission"
       ],
       "group": "",
+      "planned": false
+    },
+    {
+      "id": "g-quantity-en",
+      "branch": "grammar",
+      "stage": "A1",
+      "title": "数量与代词 en",
+      "goal": "回应活动量、保留数量并避免重复名词。",
+      "criteria": [
+        "能根据语气选择 peu 或 un peu。",
+        "能用 en 替代数量表达中的名词部分。"
+      ],
+      "refs": [
+        {
+          "lesson": 25,
+          "section": "quantity"
+        },
+        {
+          "lesson": 25,
+          "section": "pronouns"
+        }
+      ],
+      "requires": [
+        "g-partitive"
+      ],
+      "group": "structure",
+      "planned": false
+    },
+    {
+      "id": "g-ca-activity",
+      "branch": "grammar",
+      "stage": "A1",
+      "title": "用 ça 回指活动",
+      "goal": "在评价喜好时指回已提到的活动。",
+      "criteria": [
+        "能找出 ça 指代的活动。",
+        "能区别 j’aime ça 与 j’en fais。"
+      ],
+      "refs": [
+        {
+          "lesson": 25,
+          "section": "pronouns"
+        },
+        {
+          "lesson": 25,
+          "section": "reading"
+        }
+      ],
+      "requires": [
+        "g-pronouns"
+      ],
+      "group": "structure",
       "planned": false
     }
   ]
