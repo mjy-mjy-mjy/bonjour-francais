@@ -340,6 +340,18 @@ window.COURSE_LIBRARY = {
         "否定 ne… plus",
         "两个辅音之间的弱读 e"
       ]
+    },
+    {
+      "number": 26,
+      "title": "Quitter Paris",
+      "translation": "离开巴黎",
+      "pages": "80–81",
+      "core": [
+        "询问原因与表达意见",
+        "程度与数量",
+        "tout 的限定词与代词用法",
+        "代词式动词的含义"
+      ]
     }
   ],
   "lessons": [
@@ -12559,6 +12571,134 @@ window.COURSE_LIBRARY = {
         ]
       },
       "listening": "用教材街访录音，第一遍记活动，第二遍分开记录喜好、活动量和已停止的活动。"
+    },
+    {
+      "number": 26,
+      "title": "Quitter Paris",
+      "translation": "离开巴黎",
+      "pages": "80–81",
+      "core": [
+        "询问原因与表达意见",
+        "程度与数量",
+        "tout 的限定词与代词用法",
+        "代词式动词的含义"
+      ],
+      "sections": [
+        {
+          "id": "scope",
+          "title": "1. 为什么想离开巴黎？",
+          "html": "<h2>01 / 为什么想离开巴黎？</h2><p>你想搬家，一位朋友却喜欢现在的街区。学完本课，试着问出对方的理由，用一个具体条件说明自己的选择，再回应一个不同意见。以下人物、对话和题目均为本站原创。</p>"
+        },
+        {
+          "id": "words",
+          "title": "2. 从通勤和日常生活比较城乡",
+          "html": "<h2>02 / 从通勤和日常生活比较城乡</h2><p><i>en ville</i> 在城里，<i>à la campagne</i> 在乡下。<i>quitter Paris</i> 是离开巴黎，quitter 后直接接地点。谈便利可说 <i>La gare est près de chez moi.</i>（车站离我家近）；谈不便可说 <i>Dans mon village, le dernier bus part à dix-huit heures.</i>（在我的村子里，末班车六点开）。用具体地点和情况表达自己的体验。</p>"
+        },
+        {
+          "id": "reason",
+          "title": "3. 问原因，给理由",
+          "html": "<h2>03 / 问原因，给理由</h2><p><i>Pourquoi est-ce que tu veux déménager ? — Parce que mon travail est loin.</i> 你为什么想搬家？因为上班的地方远。pourquoi 引出问题，parce que 后接有主语和动词的理由。也可以把选择和理由连起来：<i>Je reste ici parce que j’aime mon quartier.</i> 遇元音要省音：<i>parce qu’il y a un parc.</i></p>"
+        },
+        {
+          "id": "degree",
+          "title": "4. 太贵、够大，还是公交车不够？",
+          "html": "<h2>04 / 太贵、够大，还是公交车不够？</h2><p>先找被衡量的对象。形容词直接跟在程度词后：<i>Ce studio est trop cher.</i> 贵得超出预算；<i>Il est assez grand pour moi.</i> 对我来说够大；<i>Il n’est pas assez lumineux.</i> 光线不够好。</p><p>数事物时，用 <b>trop de / assez de / pas assez de + 名词</b>：<i>Il y a trop de voitures, mais il n’y a pas assez de bus.</i> 汽车太多，公交车却不够。元音前用 d’：<i>assez d’espace</i>。比较 <i>très cher</i>（很贵）与 <i>trop cher</i>（超过可接受的程度）。</p>"
+        },
+        {
+          "id": "tout",
+          "title": "5. 整个街区、每条街、所有人",
+          "html": "<h2>05 / 整个街区、每条街、所有人</h2><p>修饰名词时，先看名词的性、数：<i>tout le quartier</i> 整个街区，<i>toute la ville</i> 全城，<i>tous les villages</i> 所有村子，<i>toutes les rues</i> 所有街道。单数看作一个整体，复数覆盖每个成员；<i>tous les jours</i> 指每天，<i>toute la journée</i> 指一整天。</p><p>独立作代词时，先找它指谁：<i>Mes voisins ? Tous travaillent ici.</i> 邻居们都在这里上班。<i>Mes voisines ? Elles habitent toutes ici.</i> 女邻居们都住在这里。中性 <i>tout</i> 可指一切：<i>Tout est prêt.</i> 一切都准备好了。</p>"
+        },
+        {
+          "id": "sound",
+          "title": "6. 同一个 tous，什么时候读出 s？",
+          "html": "<h2>06 / 同一个 tous，什么时候读出 s？</h2><p><i>Je prends le bus tous les jours.</i> 这里 tous /tu/ 修饰 les jours，词尾 s 不发音。<i>Mes voisins ? Je les connais tous.</i> 我认识他们所有人。这里 tous /tus/ 总括 les 所指的人，读出 /s/。先判断 tous 在句中的作用，再把两个句子分别读给同伴听。</p>"
+        },
+        {
+          "id": "verbs",
+          "title": "7. se 指自己、彼此，还是动词本身的用法？",
+          "html": "<h2>07 / se 指自己、彼此，还是动词本身的用法？</h2><p>复习第 15 课：<i>Je me lave. Elle se lave.</i> 人称变化，动作都回到主语自己。再看相互意义：<i>Lina et Paul se connaissent.</i> 莉娜认识保罗，保罗也认识莉娜。对照 <i>Lina connaît Paul.</i> 单向陈述并未说明保罗也认识她。</p><p>教材语法摘要还列出另有词义的代词式用法：<i>Je me souviens de ce village.</i> 我记得这个村子。把 <i>se souvenir de</i> 作为整体来记。看到复数主语时仍要结合意义判断：<i>Les enfants se lavent.</i> 在各自洗漱的情境中是自反。</p>"
+        },
+        {
+          "id": "opinion",
+          "title": "8. 询问意见，回应异议",
+          "html": "<h2>08 / 询问意见，回应异议</h2><p><i>Qu’est-ce que tu penses de la vie à la campagne ?</i> 邀请对方评价乡村生活。回答时用 <i>À mon avis, c’est agréable.</i> 表明是个人看法。若有不同体验，可以先承认一点，再补充限制：<i>Oui, c’est calme, mais pour moi, il n’y a pas assez de magasins.</i> 也可以直接说 <i>Je ne suis pas d’accord.</i> 再给出理由。</p>"
+        },
+        {
+          "id": "reading",
+          "title": "9. 原创对话：要不要搬到村里？",
+          "html": "<h2>09 / 原创对话：要不要搬到村里？</h2><p><i>Luc — Pourquoi veux-tu quitter Paris ?<br>Léa — Parce que mon appartement est trop petit. Dans le village de ma sœur, les maisons ont un jardin.<br>Luc — Et les transports ? À mon avis, la ville est plus pratique.<br>Léa — Pour aller au bureau, je suis d’accord. Mais moi, je travaille à la maison.</i></p><p>谁在意通勤？Luc。Léa 承认进城上班时交通很重要，但她在家工作。她想搬家的直接理由是住房太小；花园是她看中的另一项条件。</p>"
+        },
+        {
+          "id": "writing",
+          "title": "10. 写下自己的选择",
+          "html": "<h2>10 / 写下自己的选择</h2><p>写三句：选择住在哪里，给出一个与自己有关的理由，再承认另一种选择的优点。示例：<i>Je préfère vivre en ville parce que je travaille près de la gare. Dans ma rue, il y a assez de magasins. À la campagne, les nuits sont plus calmes.</i> 把工作、购物或安静程度换成你最关心的条件。</p>"
+        },
+        {
+          "id": "practice",
+          "title": "11. 书面练习与答案",
+          "html": "<h2>11 / 书面练习与答案</h2><h3>A. 问原因</h3><ol><li>询问朋友为什么住在乡下。</li></ol><details><summary>查看答案</summary><ol><li>Pourquoi est-ce que tu habites à la campagne ?</li></ol></details><h3>B. 给理由</h3><ol><li>用 il y a un jardin 说明为什么喜欢这座房子。</li></ol><details><summary>查看答案</summary><ol><li>J’aime cette maison parce qu’il y a un jardin.</li></ol></details><h3>C. 程度</h3><ol><li>“这套公寓对我们来说太小了”怎样说？</li></ol><details><summary>查看答案</summary><ol><li>Cet appartement est trop petit pour nous.</li></ol></details><h3>D. 数量</h3><ol><li>补全 Il n’y a pas assez ___ écoles.</li></ol><details><summary>查看答案</summary><ol><li>d’écoles；数量表达接 de，元音前省音。</li></ol></details><h3>E. 性数</h3><ol><li>___ la journée / ___ les rues</li></ol><details><summary>查看答案</summary><ol><li>toute la journée / toutes les rues</li></ol></details><h3>F. 读音</h3><ol><li>Tous les matins, je les vois tous. 两处 tous 怎么读？</li></ol><details><summary>查看答案</summary><ol><li>先 /tu/ 后 /tus/。前者修饰 les matins，后者指 les 所代表的人全都在内。</li></ol></details><h3>G. 语义</h3><ol><li>Nous nous connaissons. 动作发生在谁之间？</li></ol><details><summary>查看答案</summary><ol><li>我们彼此认识，认识的关系是双向的。</li></ol></details><h3>H. 词义</h3><ol><li>把“我记得那个街区”译成法语。</li></ol><details><summary>查看答案</summary><ol><li>Je me souviens de ce quartier.</li></ol></details><h3>I. 读对话</h3><ol><li>Luc 的哪一个理由对 Léa 影响较小？为什么？</li></ol><details><summary>查看答案</summary><ol><li>进城上班的交通便利；Léa 在家工作。</li></ol></details><h3>J. 表达异议</h3><ol><li>对方说村里太安静；说出不同意见，并解释。</li></ol><details><summary>查看答案</summary><ol><li>Je ne suis pas d’accord. J’aime le calme parce que je travaille chez moi.</li></ol></details>"
+        }
+      ],
+      "quickQuestions": [
+        {
+          "id": "l26-q01",
+          "question": "Le quartier est ___ bruyant pour moi.",
+          "options": [
+            "trop",
+            "trop de"
+          ],
+          "answer": 0,
+          "explanation": "bruyant 是形容词，直接接在 trop 后。",
+          "group": "grammar"
+        },
+        {
+          "id": "l26-q02",
+          "question": "Je les connais tous. 句末 tous 怎么读？",
+          "options": [
+            "/tu/",
+            "/tus/"
+          ],
+          "answer": 1,
+          "explanation": "代词总括 les 所指的人，读出末尾的 /s/。",
+          "group": "pronunciation"
+        },
+        {
+          "id": "l26-q03",
+          "question": "Les deux voisins se connaissent. 两人的关系怎样？",
+          "options": [
+            "彼此认识",
+            "各自洗漱"
+          ],
+          "answer": 0,
+          "explanation": "se connaître 在这里表示相互认识。",
+          "group": "reading"
+        }
+      ],
+      "categorySections": {
+        "grammar": [
+          "reason",
+          "degree",
+          "tout",
+          "verbs"
+        ],
+        "vocabulary": [
+          "words"
+        ],
+        "pronunciation": [
+          "sound"
+        ],
+        "speaking": [
+          "opinion"
+        ],
+        "reading": [
+          "reading"
+        ],
+        "writing": [
+          "writing"
+        ]
+      },
+      "listening": "听配套教材时，先记说话人对城市或乡村的态度，再记支持这一态度的理由；也可请同伴朗读本站原创对话。"
     }
   ]
 };

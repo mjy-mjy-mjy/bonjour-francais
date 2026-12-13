@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "scope": "当前语义技能取自现有第1—25课，不代表A1全部知识；A2—B2为学习方向规划。",
+  "scope": "当前语义技能取自现有第1—26课，不代表A1全部知识；A2—B2为学习方向规划。",
   "branches": [
     {
       "id": "pronunciation",
@@ -130,6 +130,10 @@
         },
         {
           "lesson": 5,
+          "section": "sound"
+        },
+        {
+          "lesson": 26,
           "section": "sound"
         }
       ],
@@ -353,6 +357,10 @@
         },
         {
           "lesson": 12,
+          "section": "words"
+        },
+        {
+          "lesson": 26,
           "section": "words"
         }
       ],
@@ -812,6 +820,10 @@
         {
           "lesson": 22,
           "section": "communicate"
+        },
+        {
+          "lesson": 26,
+          "section": "reason"
         }
       ],
       "requires": [
@@ -1016,6 +1028,10 @@
         {
           "lesson": 22,
           "section": "future"
+        },
+        {
+          "lesson": 26,
+          "section": "verbs"
         }
       ],
       "requires": [
@@ -1043,6 +1059,10 @@
         {
           "lesson": 17,
           "section": "quantities"
+        },
+        {
+          "lesson": 26,
+          "section": "degree"
         }
       ],
       "requires": [
@@ -1720,6 +1740,10 @@
         {
           "lesson": 24,
           "section": "reading"
+        },
+        {
+          "lesson": 26,
+          "section": "reading"
         }
       ],
       "requires": [
@@ -1805,6 +1829,10 @@
         {
           "lesson": 8,
           "section": "phrases"
+        },
+        {
+          "lesson": 26,
+          "section": "writing"
         }
       ],
       "requires": [
@@ -2557,6 +2585,60 @@
         "g-pronouns"
       ],
       "group": "structure",
+      "planned": false
+    },
+    {
+      "id": "g-tout",
+      "branch": "grammar",
+      "stage": "A1",
+      "title": "tout 的限定与指代",
+      "goal": "根据名词性数和指代对象表达整体或全体。",
+      "criteria": [
+        "能对比 toute la journée 与 tous les jours。",
+        "能区分两种 tous 的意义与读音。"
+      ],
+      "refs": [
+        {
+          "lesson": 26,
+          "section": "tout"
+        },
+        {
+          "lesson": 26,
+          "section": "sound"
+        }
+      ],
+      "requires": [
+        "g-articles",
+        "g-agreement"
+      ],
+      "group": "nominals",
+      "planned": false
+    },
+    {
+      "id": "s-opinion",
+      "branch": "speaking",
+      "stage": "A1",
+      "title": "询问意见与表达异议",
+      "goal": "比较居住条件，说明自己的取舍。",
+      "criteria": [
+        "能询问对方的看法。",
+        "能回应不同意见并说明理由。"
+      ],
+      "refs": [
+        {
+          "lesson": 26,
+          "section": "opinion"
+        },
+        {
+          "lesson": 26,
+          "section": "reading"
+        }
+      ],
+      "requires": [
+        "g-questions",
+        "s-describe"
+      ],
+      "group": "",
       "planned": false
     }
   ]

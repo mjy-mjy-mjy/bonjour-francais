@@ -225,7 +225,7 @@ test('lesson-specific category pages and search preserve the selected lesson', (
   const a = app();
   a.elements.search.listeners.input({target:{value:'Qui est-ce'}});
   assert.ok(a.elements['search-results'].innerHTML.includes('#lesson/1/questions'));
-  assert.ok(!app(null, '#lesson/26').main.innerHTML.includes('即时小测'));
+  assert.ok(!app(null, '#lesson/27').main.innerHTML.includes('即时小测'));
 });
 
 test('question IDs across courses are unique and new lesson mistakes survive reload', () => {
@@ -310,6 +310,7 @@ test('lesson 4 integrates profile reading, likes, questions and message producti
 const authoredCoverage={
   22:['voulons','savez','Il faut envoyer','最近将来时','/ɥ/','/w/','周末接待员招聘'],
   24:['Apportez votre CV.','Pendant l’entretien','entretien d’embauche'],
+  26:['Pourquoi','Je les connais tous.','se connaissent'],
   25:['Je n’en fais plus.','un peu de temps','j’aime ça'],
   23:['connaissons','Je les connais.','Je ne les connais pas.','Je ne vais pas les inviter.','Je ne leur ai pas parlé.','lui','leur','e caduc'],
   5:['des bureaux','nous sommes','Il y a','Ce sont','Qu’est-ce qu’il y a','près du bureau','les objets','复数口语标记'],
@@ -330,7 +331,7 @@ const authoredCoverage={
   21:['nous pouvons','elles peuvent','否定命令式','Téléphonez-lui','Ne lui parlez pas','/ʃ/','/ʒ/','原创虚构活动中心'],
   20:['février','août','décembre','la Chandeleur','la Fête de la musique','l’Arc de triomphe','un dîner à deux','nous offrons','nous avons offert','la semaine dernière','à cuisiner','四段原创']
 };
-const authoredCourseChecks=JSON.parse(fs.readFileSync(path.join(root,'lessons/catalog.json'),'utf8')).filter(c=>c.number>=5&&c.number<=25&&fs.existsSync(path.join(root,'lessons',String(c.number).padStart(2,'0')+'.json')));
+const authoredCourseChecks=JSON.parse(fs.readFileSync(path.join(root,'lessons/catalog.json'),'utf8')).filter(c=>c.number>=5&&c.number<=26&&fs.existsSync(path.join(root,'lessons',String(c.number).padStart(2,'0')+'.json')));
 for(const {number:n} of authoredCourseChecks)test(`lesson ${n}: verified core, skill routes and persistent review`,()=>{
   const a=app(null,'#lesson/'+n);
   for(const text of authoredCoverage[n])assert.ok(a.main.innerHTML.includes(text),text);
@@ -347,10 +348,10 @@ for(const {number:n} of authoredCourseChecks)test(`lesson ${n}: verified core, s
 });
 
 
-test('route includes authored lessons through 25 and knowledge search links reach their sections',()=>{
+test('route includes authored lessons through 26 and knowledge search links reach their sections',()=>{
   const a=app();
-  assert.ok(a.main.innerHTML.includes('前 25 课 · 教材路线'));
-  for(const n of [13,14,15,16,17,18,19,20,21,22,23,24,25])assert.ok(a.main.innerHTML.includes('#lesson/'+n));
+  assert.ok(a.main.innerHTML.includes('前 26 课 · 教材路线'));
+  for(const n of [13,14,15,16,17,18,19,20,21,22,23,24,25,26])assert.ok(a.main.innerHTML.includes('#lesson/'+n));
   a.elements.search.listeners.input({target:{value:'partons'}});
   assert.ok(a.elements['search-results'].innerHTML.includes('#lesson/13/partir'));
   a.elements.search.listeners.input({target:{value:'levons'}});
@@ -437,11 +438,11 @@ test('all completed chapters offer review without inventing lesson 37',()=>{
   assert.ok(!a.main.innerHTML.includes('#lesson/37'));
 });
 test('unfinished textbook chapters are labelled honestly and default skills use an available course',()=>{
-  const a=app(progress({currentLesson:26,completed:[23,24,25]}));
+  const a=app(progress({currentLesson:27,completed:[23,24,25,26]}));
   assert.ok(homeHero(a).includes('教材笔记'));
   assert.ok(homeHero(a).includes('详细讲义待补充'));
-  assert.ok(a.elements.navigation.innerHTML.includes('#grammar/25'));
-  assert.ok(app(a.storage.value,'#grammar').main.innerHTML.includes('Enquête'));
+  assert.ok(a.elements.navigation.innerHTML.includes('#grammar/26'));
+  assert.ok(app(a.storage.value,'#grammar').main.innerHTML.includes('Quitter Paris'));
 });
 
 test('the selected palette restores independently of progress and unknown palettes use glass',()=>{
@@ -684,7 +685,7 @@ test('reading controls appear only in long lessons and directory navigation pres
   a.context.location.hash='#lesson/14/toc';a.context.events.hashchange({oldURL:'https://example.test/#lesson/14'});
   assert.equal(a.main.innerHTML,original);assert.equal(a.elements['lesson14-toc'].scrolled,true);assert.equal(a.elements['lesson14-toc'].focused,true);
   a.elements.search.listeners.input({target:{value:'faire'}});assert.equal(a.elements['reading-tools'].hidden,true);
-  const placeholder=app(null,'#lesson/26');placeholder.context.scrollY=2000;placeholder.context.events.scroll();assert.equal(placeholder.elements['reading-tools'].hidden,true);
+  const placeholder=app(null,'#lesson/27');placeholder.context.scrollY=2000;placeholder.context.events.scroll();assert.equal(placeholder.elements['reading-tools'].hidden,true);
 });
 
 test('mobile menu exposes its expansion state and closes with navigation or Escape',()=>{
@@ -812,7 +813,7 @@ test('lesson 16 routes, search and practice preserve meaning across all skills',
   const a=app(progress({currentLesson:16}));
   assert.ok(homeHero(a).includes('Une journée avec Laure Manaudou'));
   assert.ok(!a.main.innerHTML.includes('本单元未提供详细讲义'));
-  assert.ok(a.main.innerHTML.includes('第1—25课已提供详细讲义'));
+  assert.ok(a.main.innerHTML.includes('第1—26课已提供详细讲义'));
   a.elements.search.listeners.input({target:{value:'recommençons'}});
   assert.ok(a.elements['search-results'].innerHTML.includes('#lesson/16/verbs'));
   const c=a.context.COURSE_LIBRARY.lessons.find(c=>c.number===16);
